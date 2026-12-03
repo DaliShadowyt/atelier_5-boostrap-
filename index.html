@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bizerte Voyages : circuits et excursions dans le nord de la Tunisie (Ichkeul, Ghar El Melh, Cap Blanc). Demandez votre devis en ligne.">
   <title>Bizerte Voyages – Circuits et excursions</title>
+  <!-- Icône intégrée : évite une requête /favicon.ico en 404 -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9B%B5%3C/text%3E%3C/svg%3E">
 
   <!-- Bootstrap 5.3.3 (CDN officiel) : feuille de style -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
@@ -12,119 +15,209 @@
 </head>
 <body>
 
-  <!-- ===== EN-TÊTE ===== -->
+  <!-- ===== EN-TÊTE : barre de navigation collée en haut, burger sur téléphone ===== -->
   <header id="entete">
-    <h1>Bizerte Voyages</h1>
-    <nav>
-      <ul>
-        <li><a href="#accueil">Accueil</a></li>
-        <li><a href="#circuits">Nos circuits</a></li>
-        <li><a href="#galerie">Galerie</a></li>
-        <li><a href="#devis">Demande de devis</a></li>
-      </ul>
+    <nav class="navbar navbar-expand-md navbar-dark bg-primary fixed-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#accueil">Bizerte Voyages</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal"
+                aria-controls="menu-principal" aria-expanded="false" aria-label="Afficher ou masquer le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="#circuits">Nos circuits</a></li>
+            <li class="nav-item"><a class="nav-link" href="#galerie">Galerie</a></li>
+            <li class="nav-item"><a class="nav-link" href="#devis">Demande de devis</a></li>
+          </ul>
+        </div>
+      </div>
     </nav>
   </header>
 
   <main>
 
     <!-- ===== HERO ===== -->
-    <section id="accueil">
-      <h2>Découvrez le nord de la Tunisie</h2>
-      <p>Lacs, plages, remparts et ports de pêche : l'agence Bizerte Voyages vous emmène à la rencontre de la région, avec des guides locaux et des départs tous les week-ends.</p>
-      <p>Ouverture de la saison d'été : réservez dès maintenant votre excursion.</p>
-      <a href="#devis">Demander un devis</a>
-      <a href="#circuits">Voir nos circuits</a>
-      <img src="images/hero.jpg" alt="Vue du vieux port de Bizerte au coucher du soleil">
+    <section id="accueil" class="hero text-center text-white py-5">
+      <div class="container pt-5 pb-4">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7">
+            <h1 class="display-4 fw-bold mb-4">Découvrez le nord de la Tunisie</h1>
+            <p class="lead">Lacs, plages, remparts et ports de pêche : l'agence Bizerte Voyages vous emmène à la rencontre de la région, avec des guides locaux et des départs tous les week-ends.</p>
+            <p>Ouverture de la saison d'été : réservez dès maintenant votre excursion.</p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-center mt-4">
+              <a class="btn btn-warning btn-lg fw-semibold" href="#devis">Demander un devis</a>
+              <a class="btn btn-outline-light btn-lg" href="#circuits">Voir nos circuits</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <img src="images/hero.jpg" class="img-fluid rounded-4 shadow" alt="Vue du vieux port de Bizerte au coucher du soleil">
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ===== CIRCUITS ===== -->
-    <section id="circuits">
-      <h2>Nos circuits</h2>
+    <section id="circuits" class="py-5 bg-body-tertiary">
+      <div class="container pt-3">
+        <h2 class="text-center fw-bold mb-5">Nos circuits</h2>
 
-      <article>
-        <img src="images/ichkeul.jpg" class="im" alt="Lac et montagne du parc national de l'Ichkeul">
-        <h3>Parc national de l'Ichkeul</h3>
-        <p>Une journée au bord du lac, classé au patrimoine mondial de l'UNESCO : observation des oiseaux migrateurs et randonnée facile jusqu'au sommet du Djebel Ichkeul.</p>
-        <p>Durée : 1 jour · Prix : 45 DT par personne</p>
-        <a href="#devis">Réserver</a>
-      </article>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
 
-      <article>
-        <img src="images/ghar-el-melh.jpg" class="im" alt="Port de Ghar El Melh et ses barques de pêche">
-        <h3>Ghar El Melh et Raf Raf</h3>
-        <p>Le charmant port andalou de Ghar El Melh, puis une pause baignade sur la plage de Raf Raf et un déjeuner de poisson frais face à la mer.</p>
-        <p>Durée : 1 jour · Prix : 55 DT par personne</p>
-        <a href="#devis">Réserver</a>
-      </article>
+          <div class="col">
+            <article class="card h-100 shadow-sm">
+              <div class="ratio ratio-16x9">
+                <img src="images/ichkeul.jpg" class="im card-img-top object-fit-cover" alt="Lac et montagne du parc national de l'Ichkeul" loading="lazy">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5 fw-bold">Parc national de l'Ichkeul</h3>
+                <p class="card-text">Une journée au bord du lac, classé au patrimoine mondial de l'UNESCO : observation des oiseaux migrateurs et randonnée facile jusqu'au sommet du Djebel Ichkeul.</p>
+                <p class="mt-auto mb-3 text-body-secondary">Durée : 1 jour · Prix : 45 DT par personne</p>
+                <a class="btn btn-primary btn-lg w-100" href="#devis">Réserver</a>
+              </div>
+            </article>
+          </div>
 
-      <article>
-        <img src="images/cap-blanc.jpg" class="im" alt="Falaises blanches du Cap Blanc">
-        <h3>Bizerte, Cap Blanc et Vieux Port</h3>
-        <p>Une demi-journée pour visiter la Kasbah, flâner dans le Vieux Port, puis rejoindre le Cap Blanc, point le plus septentrional du continent africain.</p>
-        <p>Durée : demi-journée · Prix : 30 DT par personne</p>
-        <a href="#devis">Réserver</a>
-      </article>
+          <div class="col">
+            <article class="card h-100 shadow-sm">
+              <div class="position-relative">
+                <div class="ratio ratio-16x9">
+                  <img src="images/ghar-el-melh.jpg" class="im card-img-top object-fit-cover" alt="Port de Ghar El Melh et ses barques de pêche" loading="lazy">
+                </div>
+                <span class="badge text-bg-danger fs-6 position-absolute top-0 end-0 m-3">−20 %</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5 fw-bold">Ghar El Melh et Raf Raf</h3>
+                <p class="card-text">Le charmant port andalou de Ghar El Melh, puis une pause baignade sur la plage de Raf Raf et un déjeuner de poisson frais face à la mer.</p>
+                <p class="mt-auto mb-3 text-body-secondary">Durée : 1 jour · Prix : 55 DT par personne</p>
+                <a class="btn btn-primary btn-lg w-100" href="#devis">Réserver</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card h-100 shadow-sm">
+              <div class="ratio ratio-16x9">
+                <img src="images/cap-blanc.jpg" class="im card-img-top object-fit-cover" alt="Falaises blanches du Cap Blanc" loading="lazy">
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h3 class="card-title h5 fw-bold">Bizerte, Cap Blanc et Vieux Port</h3>
+                <p class="card-text">Une demi-journée pour visiter la Kasbah, flâner dans le Vieux Port, puis rejoindre le Cap Blanc, point le plus septentrional du continent africain.</p>
+                <p class="mt-auto mb-3 text-body-secondary">Durée : demi-journée · Prix : 30 DT par personne</p>
+                <a class="btn btn-primary btn-lg w-100" href="#devis">Réserver</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
     </section>
 
     <!-- ===== GALERIE ===== -->
-    <section id="galerie">
-      <h2>Galerie</h2>
-      <img src="images/galerie-1.jpg" alt="Plage de sable fin près de Bizerte">
-      <img src="images/galerie-2.jpg" alt="Remparts de la Kasbah de Bizerte">
-      <img src="images/galerie-3.jpg" alt="Flamants roses sur le lac">
-      <img src="images/galerie-4.jpg" alt="Ruelle blanche et bleue">
-      <img src="images/galerie-5.jpg" alt="Pêcheurs réparant leurs filets">
-      <img src="images/galerie-6.jpg" alt="Coucher de soleil sur la mer">
+    <section id="galerie" class="py-5">
+      <div class="container pt-3">
+        <h2 class="text-center fw-bold mb-5">Galerie</h2>
+        <div class="row row-cols-2 row-cols-lg-3 g-3">
+          <div class="col"><div class="ratio ratio-4x3"><img src="images/galerie-1.jpg" class="rounded shadow-sm object-fit-cover" alt="Plage de sable fin près de Bizerte" loading="lazy"></div></div>
+          <div class="col"><div class="ratio ratio-4x3"><img src="images/galerie-2.jpg" class="rounded shadow-sm object-fit-cover" alt="Remparts de la Kasbah de Bizerte" loading="lazy"></div></div>
+          <div class="col"><div class="ratio ratio-4x3"><img src="images/galerie-3.jpg" class="rounded shadow-sm object-fit-cover" alt="Flamants roses sur le lac" loading="lazy"></div></div>
+          <div class="col"><div class="ratio ratio-4x3"><img src="images/galerie-4.jpg" class="rounded shadow-sm object-fit-cover" alt="Ruelle blanche et bleue" loading="lazy"></div></div>
+          <div class="col"><div class="ratio ratio-4x3"><img src="images/galerie-5.jpg" class="rounded shadow-sm object-fit-cover" alt="Pêcheurs réparant leurs filets" loading="lazy"></div></div>
+          <div class="col"><div class="ratio ratio-4x3"><img src="images/galerie-6.jpg" class="rounded shadow-sm object-fit-cover" alt="Coucher de soleil sur la mer" loading="lazy"></div></div>
+        </div>
+      </div>
     </section>
 
     <!-- ===== FORMULAIRE DE DEVIS ===== -->
-    <section id="devis">
-      <h2>Demande de devis</h2>
-      <p>Remplissez ce formulaire : nous vous répondons sous 24 heures.</p>
+    <section id="devis" class="py-5 bg-body-tertiary">
+      <div class="container pt-3">
+        <h2 class="text-center fw-bold mb-3">Demande de devis</h2>
+        <p class="text-center mb-5">Remplissez ce formulaire : nous vous répondons sous 24 heures.</p>
 
-      <form action="#" method="post">
-        <label for="nom">Nom et prénom</label>
-        <input type="text" id="nom" name="nom">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
 
-        <label for="email">Adresse e-mail</label>
-        <input type="email" id="email" name="email">
+            <form id="form-devis" action="#" method="post" class="card card-body shadow-sm p-4" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nom" class="form-label">Nom et prénom</label>
+                  <input type="text" class="form-control" id="nom" name="nom" required>
+                  <div class="invalid-feedback">Indiquez votre nom et prénom.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Adresse e-mail</label>
+                  <input type="email" class="form-control" id="email" name="email" required>
+                  <div class="invalid-feedback">Indiquez une adresse e-mail valide.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="tel" class="form-label">Téléphone</label>
+                  <input type="tel" class="form-control" id="tel" name="tel">
+                </div>
+                <div class="col-md-6">
+                  <label for="circuit" class="form-label">Circuit souhaité</label>
+                  <select class="form-select" id="circuit" name="circuit" required>
+                    <option value="">Choisir un circuit</option>
+                    <option value="ichkeul">Parc national de l'Ichkeul</option>
+                    <option value="ghar-el-melh">Ghar El Melh et Raf Raf</option>
+                    <option value="cap-blanc">Bizerte, Cap Blanc et Vieux Port</option>
+                  </select>
+                  <div class="invalid-feedback">Choisissez un circuit.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="voyageurs" class="form-label">Nombre de voyageurs</label>
+                  <input type="number" class="form-control" id="voyageurs" name="voyageurs" min="1" max="30" value="2">
+                </div>
+                <div class="col-md-6">
+                  <label for="date" class="form-label">Date de départ</label>
+                  <input type="date" class="form-control" id="date" name="date">
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" name="message" rows="4"></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter">
+                    <label class="form-check-label" for="newsletter">Je souhaite recevoir la newsletter</label>
+                  </div>
+                </div>
+                <div class="col-12 d-grid">
+                  <button type="submit" class="btn btn-primary btn-lg">Envoyer ma demande</button>
+                </div>
+              </div>
+            </form>
 
-        <label for="tel">Téléphone</label>
-        <input type="tel" id="tel" name="tel">
+            <!-- Alerte de succès fermable, placée sous le formulaire -->
+            <div id="alerte-succes" class="alert alert-success alert-dismissible fade show mt-4" role="alert">
+              <strong>Demande envoyée !</strong> Merci, nous vous répondons sous 24 heures.
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fermer"></button>
+            </div>
 
-        <label for="circuit">Circuit souhaité</label>
-        <select id="circuit" name="circuit">
-          <option value="">Choisir un circuit</option>
-          <option value="ichkeul">Parc national de l'Ichkeul</option>
-          <option value="ghar-el-melh">Ghar El Melh et Raf Raf</option>
-          <option value="cap-blanc">Bizerte, Cap Blanc et Vieux Port</option>
-        </select>
-
-        <label for="voyageurs">Nombre de voyageurs</label>
-        <input type="number" id="voyageurs" name="voyageurs" min="1" max="30" value="2">
-
-        <label for="date">Date de départ</label>
-        <input type="date" id="date" name="date">
-
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="4"></textarea>
-
-        <input type="checkbox" id="newsletter" name="newsletter">
-        <label for="newsletter">Je souhaite recevoir la newsletter</label>
-
-        <button type="submit">Envoyer ma demande</button>
-      </form>
+          </div>
+        </div>
+      </div>
     </section>
 
   </main>
 
   <!-- ===== PIED DE PAGE ===== -->
-  <footer>
-    <p>Bizerte Voyages · 12 avenue Habib Bourguiba, 7000 Bizerte</p>
-    <p>Téléphone : 72 00 00 00 · contact@bizerte-voyages.example</p>
+  <footer class="bg-dark text-light py-4">
+    <div class="container d-flex flex-column align-items-center text-center gap-1">
+      <p class="mb-0">Bizerte Voyages · 12 avenue Habib Bourguiba, 7000 Bizerte</p>
+      <p class="mb-0">Téléphone : 72 00 00 00 · contact@bizerte-voyages.example</p>
+    </div>
   </footer>
 
   <!-- Bootstrap 5.3.3 (CDN officiel) : script en fin de body -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    /* GitHub Pages est un hébergement statique : il ne peut pas recevoir un POST.
+       On valide le formulaire côté navigateur au lieu de l'envoyer (aucun serveur dans cet atelier). */
+    document.getElementById('form-devis').addEventListener('submit', function (e) {
+      e.preventDefault();
+      this.classList.add('was-validated');
+    });
+  </script>
 </body>
 </html>

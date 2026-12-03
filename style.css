@@ -1,1 +1,9 @@
-/* style.css — retouches que Bootstrap ne peut pas faire (chargé après Bootstrap). */
+/* style.css — seule retouche autorisée par l'atelier : l'image de fond du hero.
+   Chargé APRÈS Bootstrap. Tout le reste est fait avec les classes Bootstrap. */
+
+.hero {
+  /* voile sombre (dégradé semi-transparent) + image couvrante : le texte blanc reste lisible */
+  background:
+    linear-gradient(rgba(0, 25, 45, 0.65), rgba(0, 25, 45, 0.65)),
+    url("images/galerie-6.jpg") center / cover no-repeat;
+}
